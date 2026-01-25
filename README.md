@@ -1,6 +1,6 @@
 # Probabilistic Programming - SP2026
 
-Start in 00-install/ (To appear)
+Start in 00-install/
 
 ## Lectures Schedule
 
