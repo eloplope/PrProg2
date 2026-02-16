@@ -10,7 +10,7 @@ Start in 00-install/
 | 1       | 27/01 | Bayesian modeling and inference (Chp. 2 & 3)                           | Andrzej |
 | 2       | 03/02 | Regression (Chp. 4)                                                    | Andrzej |
 | 3       | 10/02 | Multivariate regression, confounds, categorical variables (Chp 5)      | Raúl    |
-| 4       | 17/02 | Multicolinearity, posteratment bias, colider bias (Chp 6)              | Andrzej |
+| 4       | 17/02 | Multicolinearity, post-treatment bias, collider bias (Chp 6)           | Andrzej |
 | 5       | 24/02 | (Over/under)-fitting and interactions (Chp. 7 & 8)                     | Andrzej |
 | 6       | 03/03 | Interactions between regressors (Chp. 8)                               | Andrzej |
 | 7       | 10/03 | Markov Chain Monte Carlo (Chp. 9)                                      | Andrzej |
