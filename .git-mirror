@@ -1,2 +1,4 @@
 origin: git@bitbucket.org:itu-square/2026-prpro-spring.git
-backup_mirrors: []
+backup_mirrors:
+- gitolite@dukla.ch:2026-prpro-spring
+- gitolite@localhost:2026-prpro-spring
